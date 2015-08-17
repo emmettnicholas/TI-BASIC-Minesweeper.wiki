@@ -47,20 +47,24 @@ Braces are _never_ optional, even around single-statement blocks.
 
 An alternate, condensed style is allowed when calling the callback with an error:
 
-    if (err) { done(err); return; }
-    // or
-    if (err) { next(err); return; }
+```javascript
+if (err) { done(err); return; }
+// or
+if (err) { next(err); return; }
+```
 
 If the code deviates even slightly from the above, then condensing the code into a single line is not allowed.
 
-    // Good:
-    if (!alreadyDone) {
-        doSomething();
-    }
+```javascript
+// Good:
+if (!alreadyDone) {
+    doSomething();
+}
 
-    // Bad:
-    if (!alreadyDone)
-        doSomething();
+// Bad:
+if (!alreadyDone)
+    doSomething();
+```
 
 ## Variable Declaration
 
@@ -68,17 +72,19 @@ We're less strict than other style guides when it comes to declaring variables: 
 
 A variable should only be declared once per function.
 
-    // Good:
-    var count;
-    if (user) {
-        count = user.count;
-    } else {
-        count = 0;
-    }
+```javascript
+// Good:
+var count;
+if (user) {
+    count = user.count;
+} else {
+    count = 0;
+}
 
-    // Bad:
-    if (user) {
-        var count = user.count;
-    } else {
-        var count = 0;
-    }
+// Bad:
+if (user) {
+    var count = user.count;
+} else {
+    var count = 0;
+}
+```
