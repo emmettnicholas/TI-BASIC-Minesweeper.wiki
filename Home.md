@@ -192,3 +192,31 @@ module.exoprts = new Foo();
 
 ### Errors
 
+- **Never** throw errors synchronously.
+- On the server side, use `hs.utils.spawnError` to generate errors, not the native `Error` constructor.
+- Every async error _must_ be handled; no error can be ignored.
+
+### Equality
+
+- Always use `===` and `!==`; never use `==` or `!=`.
+
+## Underscore
+
+- Among other uses, [underscore](http://underscorejs.org/) should be used for _all_ iteration.
+
+```javascript
+// Good:
+_.each(usersById, function(user, userId) {
+    doSomething(user); 
+});
+
+// Bad:
+var userId;
+var user;
+for (userId in usersById) {
+    if (usersById.hasOwnProperty(userId) {
+        user = usersById[userId];
+        doSomething(user);
+    }
+}
+```
