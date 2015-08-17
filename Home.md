@@ -21,3 +21,41 @@
 
 - Use camelCase for all identifiers, e.g. function and variable names.
 - All git branch names should also be camelCase.
+
+## Braces
+
+Use this style:
+
+    function() {
+        if (a < 0) {
+          console.log("a is negative");
+          handleNegativeA();
+        } else if (a > 0) {
+          console.log("a is positive");
+          handlePositiveA();
+        } else {
+          console.log("a is zero or NaN");
+          handleOtherA();
+        }
+    }
+
+Braces are _never_ optional, even around single-statement blocks.
+
+An alternate, condensed style is allowed when calling the callback with an error:
+
+    if (err) { done(err); return; }
+    // or
+    if (err) { next(err); return; }
+
+If the code deviates even slightly from the above, then condensing the code into a single line is not allowed.
+
+    // Good:
+    if (!alreadyDone) {
+        doSomething();
+    }
+
+    // Bad:
+    if (!alreadyDone)
+        doSomething();
+
+## Variable Declaration
