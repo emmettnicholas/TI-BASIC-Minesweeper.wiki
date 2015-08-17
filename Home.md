@@ -13,10 +13,10 @@
 // Use this style for inline comments. Notice the space character after "//".
 // This style works fine for multi-line comments.
 
-    /**
-     * Use this alternate style for documenting methods and classes. This comment
-     * style should only appear directly above method/class definitions.
-     */
+/**
+ * Use this alternate style for documenting methods and classes. This comment
+ * style should only appear directly above method/class definitions.
+ */
 ```
 
 ## camelCase
@@ -28,18 +28,20 @@
 
 Use this style:
 
-    function() {
-        if (a < 0) {
-          console.log("a is negative");
-          handleNegativeA();
-        } else if (a > 0) {
-          console.log("a is positive");
-          handlePositiveA();
-        } else {
-          console.log("a is zero or NaN");
-          handleOtherA();
-        }
+```javascript
+function() {
+    if (a < 0) {
+        console.log("a is negative");
+        handleNegativeA();
+    } else if (a > 0) {
+        console.log("a is positive");
+        handlePositiveA();
+    } else {
+        console.log("a is zero or NaN");
+        handleOtherA();
     }
+}
+```
 
 Braces are _never_ optional, even around single-statement blocks.
 
