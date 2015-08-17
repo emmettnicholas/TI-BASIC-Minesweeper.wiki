@@ -19,6 +19,14 @@
  */
 ```
 
+## that = this
+
+Use the variable `that` to maintain a reference to this:
+
+```javascript
+var that = this;
+```
+
 ## camelCase
 
 - Use camelCase for all identifiers, e.g. function and variable names.
@@ -88,3 +96,17 @@ if (user) {
     var count = 0;
 }
 ```
+
+## Spaces around tokens
+
+- `a = b + 1`, not `a=b+1`
+- `function(a, b, c) {`, not `function(a,b,c) {`
+- `if (a)`, not `if(a)`
+
+**Note** We use a denser notation for object literals than most others:
+
+- `{a: 1, b: 2}`, not `{ a: 1, b: 2 }`
+
+## Arguments
+
+If the function has more than a few arguments and it's part of the class's public interface, than assert that the arguments are of the expected type. Admittedly, this boilerplate can be tedious, but we've found that it pays dividends in the long run. (If we ever switch to [TypeScript](http://www.typescriptlang.org/), we can do away with it.)
