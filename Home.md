@@ -27,11 +27,6 @@ Use the variable `that` to maintain a reference to this.
 var that = this;
 ```
 
-## camelCase
-
-- Use camelCase for all identifiers, e.g. function and variable names.
-- All git branch names should also be camelCase.
-
 ## Braces
 
 Use this style:
@@ -219,4 +214,24 @@ for (userId in usersById) {
         doSomething(user);
     }
 }
+```
+
+## camelCase
+
+- Use camelCase for all identifiers, e.g. function and variable names.
+- All git branch names should also be camelCase.
+
+## Readability
+
+Optimize for readability over tersness in all cases. Long and descriptive variable/method names are strongly preferred!
+
+Don't use `||` and `&&` for control flow:
+
+```javascript
+// Good:
+if (!alreadyDone) {
+    doSomething();
+}
+// Bad:
+alreadyDone || doSomething();
 ```
