@@ -59,3 +59,22 @@ If the code deviates even slightly from the above, then condensing the code into
         doSomething();
 
 ## Variable Declaration
+
+We're less strict than other style guides when it comes to declaring variables: for example, its' not important that variables be declared at the top of the function. However, it's important to keep a couple rules in mind:
+
+A variable should only be declared once per function.
+
+    // Good:
+    var count;
+    if (user) {
+        count = user.count;
+    } else {
+        count = 0;
+    }
+
+    // Bad:
+    if (user) {
+        var count = user.count;
+    } else {
+        var count = 0;
+    }
