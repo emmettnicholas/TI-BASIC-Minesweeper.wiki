@@ -69,7 +69,7 @@ if (!alreadyDone)
     doSomething();
 ```
 
-## Variable Declaration
+## Variable declaration
 
 We're less strict than others when it comes to declaring variables. For example, it's not important that variables be declared at the top of the function. However, it's important to keep a couple rules in mind:
 
