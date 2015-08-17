@@ -48,7 +48,7 @@ function() {
 
 Braces are _never_ optional, even around single-statement blocks.
 
-An alternate, condensed style is allowed when calling the callback with an error:
+An alternate, condensed style is allowed _only_ when calling the callback with an error:
 
 ```javascript
 if (err) { done(err); return; }
