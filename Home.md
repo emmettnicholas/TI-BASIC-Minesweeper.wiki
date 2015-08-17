@@ -71,7 +71,7 @@ if (!alreadyDone)
 
 ## Variable Declaration
 
-We're less strict than other style guides when it comes to declaring variables: for example, its' not important that variables be declared at the top of the function. However, it's important to keep a couple rules in mind:
+We're less strict than others when it comes to declaring variables. For example, it's not important that variables be declared at the top of the function. However, it's important to keep a couple rules in mind:
 
 A variable should only be declared once per function.
 
