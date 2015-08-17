@@ -185,7 +185,7 @@ var Foo = Class.extend({
     foo: function() {
         // public method
     },
-    _bar: functino() {
+    _bar: function() {
         // private method
     }
 });
