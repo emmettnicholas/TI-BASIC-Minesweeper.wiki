@@ -238,7 +238,7 @@ In certain performance-critical code paths, we've begun to phase out Underscore 
 
 Optimize for readability over terseness in all cases. Long and descriptive variable/method names are strongly preferred!
 
-Don't use `||` and `&&` for control flow:
+Don't use `||` or `&&` for control flow:
 
 ```javascript
 // Good:
