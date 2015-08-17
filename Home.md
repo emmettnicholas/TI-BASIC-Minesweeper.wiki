@@ -156,7 +156,7 @@ function doSomething(userId, opts, done) {
 
 ## Async
 
-- Use the [async](https://github.com/caolan/async) lib for async control flow. `hs.async` is Airtable's wrapper around that library. Other options for async control exist, such as promises, but it's nice to stick with the async lib for consistency.
+- Use the [async](https://github.com/caolan/async) lib for async control flow. `hs.async` is Airtable's wrapper around that library. We avoid other control flow options, e.g. promises, for consistency's sake.
 - An async function's final callback arg should be named `done`, and should always be the last argument in the function.
 - Inner callback function's should be named `next` (followed by `innerNext` if absolute necessary)
 
