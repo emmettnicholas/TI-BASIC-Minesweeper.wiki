@@ -166,3 +166,29 @@ function getUser(userId, done) {
     ], done);
 }
 ```
+
+Classes
+
+- Use the `Class.mod` module to facilitate creation of classes, as well as inheritance. It is a slightly modified version of John Resig's code: http://ejohn.org/blog/simple-javascript-inheritance/
+- Class names should be capitalized, and instance names should not be.
+- Private or protected variables and methods in a class should be prefixed with "_".
+- To create singletons, use the normal class pattern, and then instantiate the object at the end of the file.
+
+```javascript
+var Foo = Class.extend({
+    foo: function() {
+        // public method
+    },
+    _bar: functino() {
+        // private method
+    }
+});
+
+// Export the class
+module.exports = Foo;
+// OR export the singleton
+module.exoprts = new Foo();
+```
+
+### Errors
+
