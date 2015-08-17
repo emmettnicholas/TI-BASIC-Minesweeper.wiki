@@ -21,7 +21,7 @@
 
 ## that = this
 
-Use the variable `that` to maintain a reference to this. (Lots of conventions exist around this, e.g. `var self = this`, `var _this = this`, but we went with "that":
+Use the variable `that` to maintain a reference to this.
 
 ```javascript
 var that = this;
@@ -145,5 +145,24 @@ function doSomething(userId, opts, done) {
     hs.assert(hs.utils.isNonNegativeInt(opts.count));
 
     // stuff...
+}
+```
+
+## Async
+
+- Use the [async](https://github.com/caolan/async) lib for async control flow. `hs.async` is Airtable's wrapper around that library. Other options for async control exist, such as promises, but it's nice to stick with the async lib for consistency.
+- An async function's final callback arg should be named `done`, and should always be the last argument in the function.
+- Inner callback function's should be named `next` (followed by `innerNext` if absolute necessary)
+
+```javascript
+function getUser(userId, done) {
+    hs.async.waterfall([
+        function(next) {
+            doSomething(next);
+        },
+        function(next) {
+            doSomethingElse(next);
+        }
+    ], done);
 }
 ```
