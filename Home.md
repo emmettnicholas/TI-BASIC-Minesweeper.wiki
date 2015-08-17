@@ -21,7 +21,7 @@
 
 ## that = this
 
-Use the variable `that` to maintain a reference to this:
+Use the variable `that` to maintain a reference to this. (Lots of conventions exist around this, e.g. `var self = this`, `var _this = this`, but we went with "that":
 
 ```javascript
 var that = this;
