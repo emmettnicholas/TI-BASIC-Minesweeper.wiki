@@ -208,7 +208,7 @@ module.exoprts = new Foo();
 
 ## Underscore
 
-- Among other uses, [underscore](http://underscorejs.org/) should be used for _all_ iteration.
+[Underscore](http://underscorejs.org/) is really handy, and we use it for almost all array/object manipulation. In particular, it should be used for _all_ iteration.
 
 ```javascript
 // Good:
@@ -226,6 +226,8 @@ for (userId in usersById) {
     }
 }
 ```
+
+In certain performance-critical code paths, we've begun to phase out Underscore in favor of [lodah](https://lodash.com/). It's a bit weird to use both libraries, so at some point we should probably switch to lodash completely. 
 
 ## camelCase
 
