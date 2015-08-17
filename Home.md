@@ -92,6 +92,17 @@ if (user) {
 }
 ```
 
+Never use JavaScript's condensed syntax for declaring multiple variables.
+
+```javascript
+// Good:
+var foo;
+var bar;
+
+// Bad:
+var foo, bar;
+```
+
 ## Spaces around tokens
 
 - `a = b + 1`, not `a=b+1`
