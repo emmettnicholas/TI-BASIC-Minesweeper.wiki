@@ -109,7 +109,7 @@ var foo, bar;
 - `function(a, b, c) {`, not `function(a,b,c) {`
 - `if (a)`, not `if(a)`
 
-**Note** We use a denser notation for object literals than most others:
+**Note** This is admittedly inconsistent, but we happen to use a denser notation for object literals than most others:
 
 - `{a: 1, b: 2}`, not `{ a: 1, b: 2 }`
 
