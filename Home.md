@@ -167,7 +167,7 @@ function getUser(userId, done) {
 }
 ```
 
-Classes
+### Classes
 
 - Use the `Class.mod` module to facilitate creation of classes, as well as inheritance. It is a slightly modified version of John Resig's code: http://ejohn.org/blog/simple-javascript-inheritance/
 - Class names should be capitalized, and instance names should not be.
