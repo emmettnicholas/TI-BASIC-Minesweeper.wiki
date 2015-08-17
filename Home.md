@@ -48,16 +48,6 @@ function() {
 
 Braces are _never_ optional, even around single-statement blocks.
 
-An alternate, condensed style is allowed _only_ when calling the callback with an error:
-
-```javascript
-if (err) { done(err); return; }
-// or
-if (err) { next(err); return; }
-```
-
-If the code deviates even slightly from the above, then condensing the code into a single line is not allowed.
-
 ```javascript
 // Good:
 if (!alreadyDone) {
@@ -68,6 +58,16 @@ if (!alreadyDone) {
 if (!alreadyDone)
     doSomething();
 ```
+
+An alternate, condensed style is allowed _only_ when calling the `done` or `next` callback with an error:
+
+```javascript
+if (err) { done(err); return; }
+// or
+if (err) { next(err); return; }
+```
+
+If the code deviates even slightly from the above, then condensing the code into a single line is not allowed.
 
 ## Variable declaration
 
@@ -158,7 +158,7 @@ function doSomething(userId, opts, done) {
 
 - Use the [async](https://github.com/caolan/async) lib for async control flow. `hs.async` is Airtable's wrapper around that library. We avoid other control flow options, e.g. promises, for consistency's sake.
 - An async function's final callback arg should be named `done`, and should always be the last argument in the function.
-- Inner callback function's should be named `next` (followed by `innerNext` if absolute necessary)
+- Inner callback functions should be named `next` (followed by `innerNext` if absolute necessary)
 
 ```javascript
 function getUser(userId, done) {
