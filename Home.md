@@ -173,7 +173,7 @@ function getUser(userId, done) {
 }
 ```
 
-### Classes
+## Classes
 
 - Use the `Class.mod` module to facilitate creation of classes, as well as inheritance. It is a slightly modified version of John Resig's code: http://ejohn.org/blog/simple-javascript-inheritance/
 - Class names should be capitalized, and instance names should not be.
@@ -196,13 +196,13 @@ module.exports = Foo;
 module.exoprts = new Foo();
 ```
 
-### Errors
+## Errors
 
 - **Never** throw errors synchronously.
 - On the server side, use `hs.utils.spawnError` to generate errors, not the native `Error` constructor.
 - Every async error _must_ be handled; no error can be ignored.
 
-### Equality
+## Equality
 
 - Always use `===` and `!==`; never use `==` or `!=`.
 
