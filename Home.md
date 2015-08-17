@@ -110,3 +110,40 @@ if (user) {
 ## Arguments
 
 If the function has more than a few arguments and it's part of the class's public interface, than assert that the arguments are of the expected type. Admittedly, this boilerplate can be tedious, but we've found that it pays dividends in the long run. (If we ever switch to [TypeScript](http://www.typescriptlang.org/), we can do away with it.)
+
+```javascript
+function doSomething(userId, tableId, rowId, count, done) {
+    hs.assert(hs.utils.isValidUserId(userId));
+    hs.assert(hs.utils.isValidTableId(tableId));
+    hs.assert(hs.utils.isValidRowId(rowId));
+    hs.assert(hs.utils.isNonNegativeInt(count));
+    hs.assert(_.isFunction(done));
+
+    // stuff...
+}
+```
+
+If the function has more than ~4 or 5 arguments, then including them as named properties of the `opts` argument is recommended:
+
+```javascript
+function doSomething(userId, opts, done) {
+    if (arguments.length === 2) {
+        done = opts;
+        opts = {};
+    }
+    hs.assert(hs.utils.isValidUserId(userId));
+    hs.assert(_.isFunction(done));
+
+    opts = hyperUtils.setAndEnforceDefaultOpts({
+        tableId: null
+        rowId: null,
+        count: 0
+    }, opts);
+
+    hs.assert(hs.utils.isValidTableId(opts.tableId));
+    hs.assert(hs.utils.isValidRowId(opts.rowId));
+    hs.assert(hs.utils.isNonNegativeInt(opts.count));
+
+    // stuff...
+}
+```
