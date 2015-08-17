@@ -236,7 +236,7 @@ In certain performance-critical code paths, we've begun to phase out Underscore 
 
 ## Readability
 
-Optimize for readability over tersness in all cases. Long and descriptive variable/method names are strongly preferred!
+Optimize for readability over terseness in all cases. Long and descriptive variable/method names are strongly preferred!
 
 Don't use `||` and `&&` for control flow:
 
