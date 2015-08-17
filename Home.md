@@ -234,4 +234,21 @@ if (!alreadyDone) {
 }
 // Bad:
 alreadyDone || doSomething();
+
+// It's OK to use `||` for assigning default values though:
+var count = user.count || 0;
+```
+
+Separate tail cals into two lines so it's easier to step through with the debugger:
+```javascript
+// Good:
+function foo() {
+    var ret = bar();
+    return ret;
+}
+
+// Bad:
+function foo() {
+    return bar();
+}
 ```
