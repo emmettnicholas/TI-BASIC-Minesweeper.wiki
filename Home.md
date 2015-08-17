@@ -115,7 +115,7 @@ var foo, bar;
 
 ## Arguments
 
-If the function has more than a few arguments and it's part of the class's public interface, than assert that the arguments are of the expected type. Admittedly, this boilerplate can be tedious, but we've found that it pays dividends in the long run. (If we ever switch to [TypeScript](http://www.typescriptlang.org/), we can do away with it.)
+If the function has more than a few arguments and it's part of the class's public interface, than assert that the arguments are of the expected type. This boilerplate can be tedious, but we've found that it pays dividends in the long run. (If we ever switch to [TypeScript](http://www.typescriptlang.org/), we can do away with it.)
 
 ```javascript
 function doSomething(userId, tableId, rowId, count, done) {
